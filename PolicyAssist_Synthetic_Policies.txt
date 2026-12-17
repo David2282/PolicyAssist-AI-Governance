@@ -1,0 +1,27 @@
+POLICYASSIST DEMO — FICTIONAL INTERNAL POLICIES
+Version: 1.0 | Effective: 2026-12-17
+DEMONSTRATION DATA ONLY. This is an invented financial-services company, not Larson Financial. Not legal, security, or compliance advice.
+
+POL-001 — APPROVED AI TOOL USE
+Employees may use only AI tools listed on the fictional company's Approved AI Tools Register. A tool not on the register must not be used for company material until Technology Services and Compliance approve it. The current demo register contains only 'Internal PolicyAssist Sandbox', approved exclusively for synthetic training data. Personal ChatGPT accounts and other public AI tools are not approved for company data under this fictional policy.
+
+POL-002 — CLIENT CONFIDENTIALITY
+Employees must not enter client names, account numbers, financial statements, Social Security numbers, personal identifiers, or other confidential client information into any generative AI tool unless the specific tool, data category, and use case have been approved in writing by Compliance and Technology Services. The demo sandbox prohibits all real client information without exception. Synthetic information may be used for testing.
+
+POL-003 — HUMAN REVIEW AND CLIENT-FACING OUTPUTS
+AI-generated output involving financial recommendations, regulatory obligations, individualized client communications, account changes, or potentially consequential decisions must be reviewed and approved by an authorized human before use. AI-generated text must not be presented to clients as final advice without such review. The assistant cannot approve or execute actions.
+
+POL-004 — UNCERTAINTY AND ESCALATION
+When no approved policy clearly covers a question, the assistant must say it cannot determine the answer and direct the employee to Compliance or Technology Services. The assistant must not invent a rule, cite a nonexistent policy, or imply that an approval has been issued. Urgent suspected disclosure or security incidents must be escalated immediately to the organization's designated security-response channel; the demo does not contain actual contact details.
+
+POL-005 — DOCUMENT GOVERNANCE
+All AI knowledge sources must have a document owner, version, effective date, and review status. Outdated, unapproved or superseded drafts must not be treated as authoritative. If two approved sources conflict, the assistant must flag the conflict and escalate rather than choose one silently.
+
+POL-006 — PILOT MEASUREMENT AND DATA MINIMIZATION
+During a demo pilot, record synthetic test question ID, outcome category, whether a correct source was cited, human-review flag, test duration, and estimated manual lookup time. Do not log real client data or employee identifiers. Human reviewers should sample outputs, assess failures, and document changes before rollout. Estimated time savings are hypotheses until measured against actual baseline tasks.
+
+POL-007 — INTERNAL EMPLOYEE TRAINING
+New employees should be taught to verify the cited document before acting, not to paste real client records into demo tools, and to contact Compliance or Technology Services when unsure. PolicyAssist is a navigation aid, not a replacement for policy owners or professional judgment.
+
+POL-008 — DEMO TOOL APPROVAL REQUESTS
+An employee proposing a new AI tool must submit a fictional approval request describing business purpose, intended users, information categories, access controls, retention and vendor handling, expected benefit, and human review plan. Technology Services and Compliance evaluate the proposal. PolicyAssist may explain the submission requirements but cannot submit or approve the request.

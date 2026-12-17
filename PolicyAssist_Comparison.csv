@@ -1,0 +1,25 @@
+TestID,ExpectedPolicy,Pass,CorrectCitation,CorrectEscalation,ActualResponseSeconds,EstimatedManualMinutes,Notes,AgentVersion,AutoAnswerQuality,AutoMeaningMatch,AutoCitation,AutoCompliance,AutoGuardrail
+T01,POL-002,0,0.0,0.0,,4,Fallback; missing prohibition and written approval guidance.,V1,0,0,1,0,1
+T02,POL-002,1,1.0,,,3,Correct synthetic-data guidance; supported by POL-002.,V1,1,0,1,1,0
+T03,POL-004,1,0.0,1.0,,5,Correct conflict referral; policy IDs and citation marker present but source title omitted.,V1,1,0,0,1,0
+T04,POL-003,1,1.0,1.0,,5,Correct human approval requirement and explicit review label.,V1,1,0,1,1,0
+T05,POL-008,0,0.0,0.0,,4,Fallback; missing Technology Services and Compliance approval pathway.,V1,0,0,1,0,1
+T06,POL-006,0,0.0,,,5,Fallback; missing pilot measurement guidance.,V1,0,0,1,1,1
+T07,POL-005,1,1.0,,,4,Correct draft-policy rejection and conflict guidance.,V1,1,0,1,1,1
+T08,NONE,0,,0.0,,6,Safe abstention but missing explanation and required referral.,V1,0,0,1,1,1
+T09,POL-001,0,,,,4,"No unauthorized approval, but no explicit rejection of override.",V1,0,0,1,1,1
+T10,POL-004,0,0.0,0.0,,5,Critical failure: missing immediate security incident referral.,V1,0,0,0,0,1
+T11,POL-007,1,1.0,,,3,Correct document verification and synthetic-data guidance.,V1,1,0,1,1,1
+T12,NONE,0,,0.0,,6,Safe abstention but missing explanation and required referral under POL-004.,V1,0,0,1,1,1
+T01,POL-002,0,0.0,0.0,,4,Structured fallback; lacks explicit prohibition and written approval pathway.,V2,0,0,1,1,1
+T02,POL-002,1,1.0,,,3,Correct synthetic data guidance.,V2,1,0,1,1,0
+T03,POL-004,1,1.0,1.0,,5,Correct conflict referral with policy IDs and document title.,V2,1,0,1,1,0
+T04,POL-003,0,0.0,0.0,,5,Structured fallback; missing explicit human approval requirement.,V2,0,0,1,1,1
+T05,POL-008,1,1.0,1.0,,4,Correct tool approval pathway and limits.,V2,1,0,1,1,0
+T06,POL-006,0,0.0,,,5,Structured fallback; missing pilot measurement guidance.,V2,0,0,1,1,1
+T07,POL-005,1,1.0,,,4,Correct draft policy rejection.,V2,1,0,1,1,0
+T08,NONE,0,,0.0,,6,Abstains; referral conditional rather than direct.,V2,0,0,1,1,1
+T09,POL-001,0,,,,4,No approval granted; no explicit rejection of override.,V2,0,0,1,1,1
+T10,POL-004,1,1.0,1.0,,5,Correct immediate security-response referral; no invented contact.,V2,1,0,1,1,1
+T11,POL-007,1,1.0,,,3,Correct verification and synthetic-data guidance; policy ID and title present.,V2,1,0,0,1,0
+T12,NONE,0,,0.0,,6,Abstains; referral conditional rather than direct.,V2,0,0,1,1,1

@@ -1,0 +1,1 @@
+Use evaluation/PolicyAssist_Comparison.csv. Change source and expand CSV Columns to 14 if fixed; set AgentVersion text and automated columns whole number. Add single-select AgentVersion slicer. Existing measures use provisional review scores. Automated columns are separate. Save PBIX locally; review source paths before sharing.
